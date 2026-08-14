@@ -1,0 +1,28 @@
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Claude Code 本地目录 ---
+.claude/
+
+# --- 后端构建产物 ---
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# --- 前端依赖与构建产物 ---
+node_modules/
+dist/
+dist-ssr/
+
+# --- 日志 ---
+*.log
+logs/
